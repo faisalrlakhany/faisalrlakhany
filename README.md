@@ -86,12 +86,20 @@
 </p>
 
 <p align="center">
+  <img src="images/tech-marquee.svg" width="100%" height="64" alt="Scrolling tech stack: React, Next.js, Node.js, TypeScript, Firebase, MongoDB, MySQL, Tailwind, Express" />
+</p>
+
+<p align="center">
   <img src="images/divider.svg" width="100%" height="30" alt="" />
 </p>
 
 <!-- ================= FEATURED PROJECTS ================= -->
 <a name="projects"></a>
 <h2 align="center">🚀 Featured Projects</h2>
+
+<p align="center">
+  <img src="images/spotlight.svg" width="900" alt="Spotlight: Attendance Management Portal with Admin, Teacher and Student panels" />
+</p>
 
 <table align="center">
   <tr>
@@ -215,6 +223,12 @@
 <!-- ================= CONTACT ================= -->
 <a name="contact"></a>
 <h3 align="center">💬 Let's build something great together</h3>
+
+<p align="center">
+  <a href="mailto:faisallakhany707@gmail.com">
+    <img src="images/cta-connect.svg" width="900" alt="Let's build something great — email Muhammad Faisal Lakhany" />
+  </a>
+</p>
 
 <p align="center">
   <a href="mailto:faisallakhany707@gmail.com"><img src="https://img.shields.io/badge/Say_Hello-faisallakhany707%40gmail.com-2575fc?style=for-the-badge&logo=gmail&logoColor=white" alt="Say hello" /></a>

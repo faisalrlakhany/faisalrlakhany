@@ -9,8 +9,8 @@
     </linearGradient>
   </defs>
   <line x1="0" y1="18" x2="1200" y2="18" stroke="#64748b" stroke-opacity="0.28" stroke-width="1"/>
-  <rect x="0" y="17" width="0" height="2" rx="1" fill="url(#dg)">
-    <animate attributeName="width" from="0" to="1200" dur="2.4s" begin="0s" fill="freeze"/>
+  <rect x="0" y="17" width="1200" height="2" rx="1" fill="url(#dg)">
+    
   </rect>
   <circle cx="0" cy="18" r="3" fill="#22d3ee">
     <animate attributeName="cx" values="0;1200" dur="6s" repeatCount="indefinite"/>
